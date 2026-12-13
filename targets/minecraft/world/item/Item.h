@@ -416,6 +416,9 @@ public:
     static Item* lead;
     static Item* nameTag;
 
+    static Item* minecart_command_block;
+
+
     static const int shovel_iron_Id = 256;
     static const int pickAxe_iron_Id = 257;
     static const int hatchet_iron_Id = 258;
@@ -620,6 +623,12 @@ public:
     static const int horseArmorDiamond_Id = 419;
     static const int lead_Id = 420;
     static const int nameTag_Id = 421;
+
+
+
+    // 1.7 Backport
+
+    static const int minecart_command_block_Id = 422;
 
 public:
     const int id;

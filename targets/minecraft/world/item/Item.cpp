@@ -315,6 +315,9 @@ Item* Item::horseArmorDiamond = nullptr;
 Item* Item::lead = nullptr;
 Item* Item::nameTag = nullptr;
 
+// 1.7 Backport
+Item* Item::minecart_command_block = nullptr;
+
 void Item::staticCtor() {
     Item::sword_wood =
         (new WeaponItem(12, _Tier::WOOD))
@@ -1337,6 +1340,19 @@ void Item::staticCtor() {
                         ->setIconName("name_tag")
                         ->setDescriptionId(IDS_ITEM_NAME_TAG)
                         ->setUseDescriptionId(IDS_DESC_NAME_TAG);
+
+
+
+    // 1.7 Backports
+
+
+    minecart_command_block = (new Item(minecart_command_block_Id - 256))
+    //->setIconName("minecart_command_block")
+    ->setDescriptionId(IDS_ITEM_MINECART_COMMAND_BLOCK)
+    ->setUseDescriptionId(IDS_DESC_MINECART_COMMAND_BLOCK)
+    ->setIconName("diamond_horse_armor");
+    //->setDescriptionId(IDS_ITEM_NAME_TAG)
+    //->setUseDescriptionId(IDS_DESC_NAME_TAG);
 }
 
 // 4J Stu - We need to do this after the staticCtor AND after staticCtors for

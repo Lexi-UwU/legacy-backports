@@ -1045,7 +1045,12 @@ The colors of the bed are always the same, regardless of the colors of wool used
 
 	<data name="IDS_DESC_NAME_TAG">
 		<value>Used to name mobs in the world.</value>
-	</data>	
+
+	</data>
+
+	<data name="IDS_DESC_MINECART_COMMAND_BLOCK">
+		<value>Used to name mobs in the world.</value>
+	</data>
 
 	<data name="IDS_DESC_BREAD">
 		<value>Restores 2.5{*ICON_SHANK_01*}.</value>
@@ -2940,6 +2945,12 @@ Can also be used for low-level lighting.</value>
 	<data name="IDS_ITEM_NAME_TAG">
 		<value>Name Tag</value>
 	</data>	
+
+
+
+	<data name="IDS_ITEM_MINECART_COMMAND_BLOCK">
+		<value>Name Tag</value>
+	</data>
 
 	<data name="IDS_TILE_STONE">
 		<value>Stone</value>
