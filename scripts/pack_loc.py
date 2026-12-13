@@ -84,8 +84,26 @@ print(first_key)
 print("IMPORTANT ^ ")
 print("\n^^^^^^^^^^^^^^^^"*100)
 
-langs["en-EN"]["IDS_ITEM_MINECART_COMMAND_BLOCK"] = "Testing123"
-langs["en-EN"]["IDS_DESC_MINECART_COMMAND_BLOCK"] = "Testing123"
+def addLang(key, value, lang = "en-EN"):
+    langs[lang][key] = value
+
+#langs["en-EN"]["IDS_ITEM_MINECART_COMMAND_BLOCK"] = "Minecart Comamnd Block"
+#langs["en-EN"]["IDS_DESC_MINECART_COMMAND_BLOCK"] = "A minecart that can run commands"
+
+
+
+
+addLang("IDS_ITEM_MINECART_COMMAND_BLOCK", "Minecart Comamnd Block" )
+addLang("IDS_DESC_MINECART_COMMAND_BLOCK", "A minecart that can run commands" )
+
+addLang("IDS_ITEM_RAW_SALMON", "Raw salmon" )
+
+addLang("IDS_ITEM_CLOWN_FISH", "Clown fish" )
+
+addLang("IDS_ITEM_COOKED_SALMON", "Cooked salmon" )
+
+
+
 "IDS_DESC_MINECART_COMMAND_BLOCK"
 print(f"Processed {len(langs)} languages")
 
