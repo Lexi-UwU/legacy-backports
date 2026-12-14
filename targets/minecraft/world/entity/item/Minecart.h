@@ -25,6 +25,7 @@ public:
     static const int TYPE_TNT = 3;
     static const int TYPE_SPAWNER = 4;
     static const int TYPE_HOPPER = 5;
+    static const int TYPE_COMMAND_BLOCK = 6;
 
 public:
     static const int serialVersionUID = 0;

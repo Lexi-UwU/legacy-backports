@@ -25,6 +25,8 @@
 #include "minecraft/world/entity/item/MinecartHopper.h"
 #include "minecraft/world/entity/item/MinecartRideable.h"
 #include "minecraft/world/entity/item/MinecartSpawner.h"
+#include "minecraft/world/entity/item/MinecartCommandBlock.h"
+
 #include "minecraft/world/entity/item/MinecartTNT.h"
 #include "minecraft/world/entity/player/Abilities.h"
 #include "minecraft/world/entity/player/Player.h"
@@ -101,6 +103,8 @@ std::shared_ptr<Minecart> Minecart::createMinecart(Level* level, double x,
         case TYPE_HOPPER:
             return std::shared_ptr<MinecartHopper>(
                 new MinecartHopper(level, x, y, z));
+        case TYPE_COMMAND_BLOCK:
+            return std::make_shared<MinecartCommandBlock>(level, x, y, z);
         default:
             return std::shared_ptr<MinecartRideable>(
                 new MinecartRideable(level, x, y, z));
