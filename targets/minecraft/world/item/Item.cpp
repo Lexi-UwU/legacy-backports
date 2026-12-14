@@ -1346,11 +1346,11 @@ void Item::staticCtor() {
     // 1.7 Backports
 
 
-    minecart_command_block = (new Item(minecart_command_block_Id - 256))
+    minecart_command_block = (new MinecartItem(minecart_command_block_Id - 256, Minecart::TYPE_RIDEABLE))
     //->setIconName("minecart_command_block")
     ->setDescriptionId(IDS_ITEM_MINECART_COMMAND_BLOCK)
     ->setUseDescriptionId(IDS_DESC_MINECART_COMMAND_BLOCK)
-    ->setIconName("diamond_horse_armor");
+    ->setIconName("minecart_command_block");
     //->setDescriptionId(IDS_ITEM_NAME_TAG)
     //->setUseDescriptionId(IDS_DESC_NAME_TAG);
 }

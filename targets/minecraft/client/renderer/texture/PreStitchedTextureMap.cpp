@@ -492,6 +492,10 @@ void PreStitchedTextureMap::loadUVs() {
         ADD_ICON(12, 14, "frame")
         ADD_ICON(12, 15, "enchantedBook")
 
+
+
+        ADD_ICON(13, 7, "minecart_command_block")
+
         ADD_ICON(14, 0, "skull_skeleton")
         ADD_ICON(14, 1, "skull_wither")
         ADD_ICON(14, 2, "skull_zombie")
