@@ -1,0 +1,5 @@
+
+python3 scripts/list_sources.py
+meson setup build --reconfigure
+meson compile -C build
+./build/targets/app/Minecraft.Client

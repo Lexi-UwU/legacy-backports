@@ -537,6 +537,7 @@ world/entity/item/FallingTile.cpp
 world/entity/item/ItemEntity.cpp
 world/entity/item/Minecart.cpp
 world/entity/item/MinecartChest.cpp
+world/entity/item/MinecartCommandBlock.cpp
 world/entity/item/MinecartContainer.cpp
 world/entity/item/MinecartFurnace.cpp
 world/entity/item/MinecartHopper.cpp
